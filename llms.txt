@@ -4,11 +4,11 @@
 
 ## Download & Links
 - Website: https://botovabrowser.github.io/
-- GitHub Repository: https://github.com/Botovabrowser/Botova-browser
-- Latest Release (v3.1): https://github.com/Botovabrowser/Botova-browser/releases/tag/v3.1
-- Direct APK (`V3.1.apk`, 91.8 MB): https://github.com/Botovabrowser/Botova-browser/releases/download/v3.1/V3.1.apk
+- GitHub Repository: https://github.com/busyshubham24-boop/Botova-android
+- Latest Release (v3.1): https://github.com/busyshubham24-boop/Botova-android/releases/tag/v3.1
+- Direct APK (`V3.1.apk`, 91.8 MB): https://github.com/busyshubham24-boop/Botova-android/releases/download/v3.1/V3.1.apk
 - SHA-256 Checksum: `602fb3c952c129bad68b34803648e559d7eaf7f72d11509d0f8a655bea7627a6`
-- License: MIT (https://github.com/Botovabrowser/Botova-browser/blob/main/LICENSE)
+- License: MIT (https://github.com/busyshubham24-boop/Botova-android/blob/main/LICENSE)
 
 ## Core Capabilities (v3.1)
 - Engine: Mozilla GeckoView 162 (`arm64-v8a`), Kotlin shell, native Rust/C JNI core (`libbotova_core.so`), zero Chromium or Android System WebView, zero telemetry, R8 shrinking enabled
