@@ -55,7 +55,7 @@
         "softwareVersion": "3.1",
         "fileSize": "91.8MB",
         "datePublished": "2026-12-09",
-        "dateModified": "2026-12-20",
+        "dateModified": "2026-12-25",
         "description": "Fast, open-source, privacy-first Android web browser powered by Mozilla GeckoView 162 (arm64-v8a) with a native Rust/C ad-blocking core, per-site Google Auth isolation, Firefox WebExtensions, customizable JSON UI packs, on-device DevTools, and a local AES-256-GCM password vault.",
         "url": "https://botovabrowser.github.io/",
         "image": "https://botovabrowser.github.io/icon-192.png",
@@ -94,6 +94,9 @@
       --border: #222225;
       --link: #2997ff;
       --code-bg: #18181b;
+      --warn-bg: #1c160c;
+      --warn-border: #4a3514;
+      --warn-text: #f5d08a;
       --max-w: 980px;
     }
 
@@ -162,6 +165,7 @@
       font-weight: 600;
       letter-spacing: -0.01em;
       color: var(--text);
+      flex-shrink: 0;
     }
 
     .brand:hover {
@@ -181,6 +185,7 @@
       gap: 28px;
       font-size: 13.5px;
       font-weight: 400;
+      white-space: nowrap;
     }
 
     .nav-links a {
@@ -278,6 +283,34 @@
       color: var(--text-secondary);
     }
 
+    .signing-notice {
+      margin: 18px auto 0;
+      max-width: 580px;
+      padding: 12px 16px;
+      background-color: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 12px;
+      font-size: 13.5px;
+      line-height: 1.55;
+      color: var(--warn-text);
+      text-align: left;
+    }
+
+    .signing-notice strong {
+      color: #fde6b4;
+      font-weight: 600;
+    }
+
+    .signing-notice code {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #fde6b4;
+    }
+
+    .panel .signing-notice {
+      margin: 18px 0 0;
+      max-width: none;
+    }
+
     /* Sections */
     section {
       padding: 80px 0;
@@ -368,8 +401,10 @@
       border: 1px solid var(--border);
       border-radius: 12px;
       max-width: 100%;
-      overflow-x: auto;
-      -webkit-overflow-scrolling: touch;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+      overflow-x: hidden;
       font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 13px;
       line-height: 1.6;
@@ -380,7 +415,7 @@
       background: none;
       padding: 0;
       font-size: inherit;
-      overflow-wrap: normal;
+      overflow-wrap: anywhere;
     }
 
     .specs {
@@ -459,6 +494,10 @@
         justify-content: flex-start;
       }
 
+      .signing-notice {
+        margin-left: 0;
+      }
+
       section {
         padding: 56px 0;
       }
@@ -475,15 +514,26 @@
 
     @media (max-width: 560px) {
       .container {
-        padding: 0 18px;
+        padding: 0 16px;
+      }
+
+      .nav {
+        gap: 10px;
+      }
+
+      .brand {
+        gap: 7px;
+        font-size: 14px;
+      }
+
+      .brand img {
+        width: 22px;
+        height: 22px;
       }
 
       .nav-links {
-        gap: 16px;
-      }
-
-      .nav-links a:nth-child(2) {
-        display: none;
+        gap: 12px;
+        font-size: 12.5px;
       }
     }
   </style>
@@ -519,6 +569,9 @@
         91.8 MB &middot; Android 8.0–16 (<code>arm64-v8a</code>) &middot; MIT License &middot;
         <a href="https://github.com/busyshubham24-boop/Botova-android/releases/download/v3.1/V3.1.apk.sha256">SHA-256</a>
       </p>
+      <div class="signing-notice" role="note">
+        <strong>Upgrade notice:</strong> <code>V3.1.apk</code> is debug-signed. If you are upgrading from an older <code>v3.0</code> install signed with a different key, uninstall the previous version first before installing <code>V3.1.apk</code>.
+      </div>
     </div>
 
     <section id="features" aria-labelledby="features-heading">
@@ -617,6 +670,9 @@
           <pre><code>sha256sum V3.1.apk
 # 602fb3c952c129bad68b34803648e559d7eaf7f72d11509d0f8a655bea7627a6</code></pre>
           <a class="btn-primary" href="https://github.com/busyshubham24-boop/Botova-android/releases/download/v3.1/V3.1.apk">Download V3.1.apk</a>
+          <div class="signing-notice" role="note">
+            <strong>Upgrade notice:</strong> <code>V3.1.apk</code> is debug-signed. Upgrading from an older <code>v3.0</code> install signed with a different key requires uninstalling <code>v3.0</code> first.
+          </div>
         </div>
 
         <div class="panel">
