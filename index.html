@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Botova Browser 4.0 — Fast, Private Open-Source Android Browser</title>
-  <meta name="description" content="Download Botova Browser 4.0 for Android: an open-source, privacy-focused browser built on Mozilla GeckoView 162 with a native Rust filtering core, Layout Studio and JSON UI packs, dedicated Firefox WebExtensions manager, fingerprint protection, and on-device mobile DevTools.">
+  <title>Botova Browser 4.0 — Private GeckoView Android Browser with Strict Subsystem Boundaries</title>
+  <meta name="description" content="Botova Browser 4.0 for Android: open-source Mozilla GeckoView 162 browser with a native Rust core and strict 3-ring subsystem boundaries—separating Trusted Core privacy and verified updates from opt-in Layout Studio, Firefox WebExtensions, and DevTools.">
   <meta name="keywords" content="Botova Browser, Botova 4.0, Botova browser v4, open source Android browser, privacy Android browser, Mozilla GeckoView browser, customizable Android browser, Layout Studio, ad blocker browser Android, Firefox extensions Android, Android browser with DevTools">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#000000">
@@ -547,6 +547,7 @@
       </a>
       <nav class="nav-links" aria-label="Primary navigation">
         <a href="#features">Features</a>
+        <a href="#boundaries">Boundaries</a>
         <a href="#release">4.0 Release</a>
         <a href="#install">Download</a>
         <a href="https://github.com/busyshubham24-boop/Botova-android" rel="noopener">GitHub</a>
@@ -613,6 +614,36 @@
           <h3>On-Device DevTools and Hardened Update Safety</h3>
           <p>
             Inspect live pages directly on Android with a shell-style JavaScript terminal alongside Console, Network, DOM, and Storage tools. Release updates run verified local-midnight checks that validate APK SHA-256, package identity, version code, signer certificate, and revocation status before installation—failing closed whenever policy cannot be confirmed.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="boundaries" aria-labelledby="boundaries-heading">
+      <h2 id="boundaries-heading" class="section-title">Clear boundaries by design.</h2>
+      <p class="section-intro">
+        Botova is a fast, private GeckoView browser—not an unbounded suite. Every feature lives in one of three architectural rings so customization or power tools never compromise browsing or security.
+      </p>
+
+      <div class="feature-list">
+        <article class="panel">
+          <h3>Ring 1: Trusted Core (Always On)</h3>
+          <p>
+            Navigation and tabs (<code>GeckoRuntime</code>), native Rust/C filtering (<code>libbotova_core.so</code>), fingerprint protection, and fail-closed verified updates form the minimal trusted core. No theme, UI pack, or extension can hide security indicators, permission prompts, or Safe-Mode recovery.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Ring 2: Isolated Features (Opt-In &amp; Lazy)</h3>
+          <p>
+            Layout Studio, runtime JSON UI packs, the Firefox WebExtensions manager, on-device DevTools JS terminal, and omnibar visual search stay lazy-loaded and isolated. DevTools hooks remain detached during normal browsing, tab previews stay read-only against session restore, and GeckoView engine updates stay quarantined until reviewed.
+          </p>
+        </article>
+
+        <article class="panel">
+          <h3>Ring 3: OS-Delegated Services</h3>
+          <p>
+            Credential security belongs behind Android platform boundaries—letting you rely on your preferred password manager (Bitwarden, Proton Pass, KeePassDX, or Google Password Manager) rather than mixing sensitive vault logic with page DOM, themes, or extensions.
           </p>
         </article>
       </div>
@@ -721,6 +752,7 @@
         <a href="https://github.com/busyshubham24-boop/Botova-android" rel="noopener">Source Code</a>
         <a href="https://github.com/busyshubham24-boop/Botova-android/blob/main/CHANGELOG.md" rel="noopener">Changelog</a>
         <a href="https://github.com/busyshubham24-boop/Botova-android/blob/main/PRIVACY.md" rel="noopener">Privacy</a>
+        <a href="https://github.com/busyshubham24-boop/Botova-android/blob/main/ARCHITECTURE.md" rel="noopener">Boundaries</a>
         <a href="https://github.com/busyshubham24-boop/Botova-android/blob/main/SECURITY.md" rel="noopener">Security</a>
       </div>
     </div>
