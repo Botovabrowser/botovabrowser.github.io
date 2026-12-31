@@ -5,10 +5,10 @@
 ## Download & Links
 - Website: https://botovabrowser.github.io/
 - GitHub Repository: https://github.com/busyshubham24-boop/Botova-android
-- Latest Release (v4.0 — Botova browser v4): https://github.com/busyshubham24-boop/Botova-android/releases/tag/v4.0
-- Direct APK (`v4.apk`, 92.0 MB): https://github.com/busyshubham24-boop/Botova-android/releases/download/v4.0/v4.apk
-- SHA-256 Checksum: `75ae7cdfa103c6ded28f99f475a9e86f509139f7f9a35d01ba161f091667ba45`
-- Upgrade Note: Can't update with 3.1. Uninstall 3.1 first (back up local data) before installing `v4.apk`.
+- Latest Release (v4.1 — Botova browser v4.1): https://github.com/busyshubham24-boop/Botova-android/releases/tag/v4.1
+- Direct APK (`v4.1.apk`, 92.0 MB): https://github.com/busyshubham24-boop/Botova-android/releases/download/v4.1/v4.1.apk
+- SHA-256 Checksum: `84f5a8accdabc919c47d388f26b28cf07457f1a550ecba9f52589ac6d788fccc`
+- Upgrade Note: Can't update with 3.1. Uninstall 3.1 first (back up local data) before installing `v4.1.apk`.
 - License: MIT (https://github.com/busyshubham24-boop/Botova-android/blob/main/LICENSE)
 
 ## Core Capabilities (v4.0)
