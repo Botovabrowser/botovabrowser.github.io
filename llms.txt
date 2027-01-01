@@ -1,20 +1,20 @@
-# Botova Browser 4.0 for Android
+# Botova Browser 4.1.1 – STABLE for Android
 
 > Open-source, privacy-focused, and customizable Android web browser powered by Mozilla GeckoView 162 (`arm64-v8a`) with zero telemetry, a native Rust/C filtering core, Layout Studio and runtime JSON UI packs, dedicated Firefox WebExtensions manager, fingerprint protection, verified release updates, and on-device mobile DevTools.
 
 ## Download & Links
 - Website: https://botovabrowser.github.io/
 - GitHub Repository: https://github.com/busyshubham24-boop/Botova-android
-- Latest Release (v4.1 — Botova browser v4.1): https://github.com/busyshubham24-boop/Botova-android/releases/tag/v4.1
-- Direct APK (`v4.1.apk`, 92.0 MB): https://github.com/busyshubham24-boop/Botova-android/releases/download/v4.1/v4.1.apk
-- SHA-256 Checksum: `84f5a8accdabc919c47d388f26b28cf07457f1a550ecba9f52589ac6d788fccc`
-- Upgrade Note: Can't update with 3.1. Uninstall 3.1 first (back up local data) before installing `v4.1.apk`.
+- Latest Release (v4.1.1 — Botova browser 4.1.1 – STABLE): https://github.com/busyshubham24-boop/Botova-android/releases/tag/v4.1.1
+- Direct APK (`Botova-4.1.1-arm64.apk`, 92.0 MB): https://github.com/busyshubham24-boop/Botova-android/releases/download/v4.1.1/Botova-4.1.1-arm64.apk
+- SHA-256 Checksum: `8d6f02f839aa86d2d339ac80be9f046bfabc1069e3bbab841224d13c4af4622a`
+- Upgrade Note: Can't update with 3.1. Uninstall 3.1 first (back up local data) before installing `Botova-4.1.1-arm64.apk`.
 - License: MIT (https://github.com/busyshubham24-boop/Botova-android/blob/main/LICENSE)
 
-## Core Capabilities (v4.0)
-- Engine: Mozilla GeckoView 162 (`162.0.20261204170453`, `arm64-v8a`), Kotlin shell, native Rust/C JNI filtering core (`libbotova_core.so`), zero Chromium or Android System WebView, zero telemetry, R8 shrinking enabled
+## Core Capabilities (v4.1.1)
+- Engine: Mozilla GeckoView 162 (`162.0.20261218144139`, `arm64-v8a`), Kotlin shell, native Rust/C JNI filtering core (`libbotova_core.so`), zero Chromium or Android System WebView, zero telemetry, R8 shrinking enabled
 - UI & Customization: Runtime JSON UI packs (colors, spacing, density, radii, text scales, toolbar placement, menu style, settings layout), Layout Studio with schema-driven and gesture-based editing, compact and classic navigation modes, pull-to-refresh, search overlay, and extension sidebar
 - Extensions & Input: Dedicated Firefox WebExtensions manager with keyboard-safe search/settings, direct omnibar image paste and visual search, and Botova-accented image context menu
 - Tabs & DevTools: Tab page-state records/previews, improved session restoration, and on-device DevTools with shell-style JavaScript terminal, Console, Network, DOM, and Storage tools
 - Privacy & Update Safety: GeckoView fingerprint-protection policy, network privacy controls, Total Cookie Protection, HTTPS-Only mode, per-site Google Auth isolation, and fail-closed verified release updates (SHA-256, package identity, version code, signer certificate, revocation checks, rollout cohorts, and kill switches)
-- Compatibility: Android 8.0 to Android 16 (`minSdk 26`, `targetSdk 36`, `compileSdk 37.2`), Package ID `com.botova.browser`, `versionName` `4.0`, `versionCode` `7`
+- Compatibility: Android 8.0 to Android 16 (`minSdk 26`, `targetSdk 36`, `compileSdk 37.2`), Package ID `com.botova.browser`, `versionName` `4.1.1`, `versionCode` `10`
